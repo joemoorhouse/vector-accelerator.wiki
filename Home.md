@@ -1,5 +1,3 @@
-Welcome to the vector-accelerator wiki!
-
 # About vector-accelerator
 vector-accelerator is a maths library that provides high-performance vector operations. These can be run:
 * In immediate-execution mode, where vector operations are accelerated using Intel VML (hardware-tuned, vectorised operations)
