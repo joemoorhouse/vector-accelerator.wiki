@@ -7,4 +7,5 @@ In deferred-execution mode, it is also possible to evaluate the derivative of a 
 
 An example of how these techniques can be used to build a high-performance financial risk engine is provided.
 
-[Get Started](Get started)
+[Get started](Get started)
+[Get started](Get started)
