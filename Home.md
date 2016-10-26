@@ -8,4 +8,5 @@ In deferred-execution mode, it is also possible to evaluate the derivative of a 
 An example of how these techniques can be used to build a high-performance financial risk engine is provided.
 
 *[Get started](Get started)
+
 *[Vector Adjoint Algorithmic Differentation (AAD)](Vector Adjoint Algorithmic Differentation (AAD))
